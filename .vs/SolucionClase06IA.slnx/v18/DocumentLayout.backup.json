@@ -3,6 +3,18 @@
   "WorkspaceRootPath": "C:\\Modulo2IAUNC\\SolucionClase06IA\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{3C72C8F6-8F7C-181C-5D7B-533BA5B37F91}|Chatbot.Backend\\Chatbot.Backend.csproj|c:\\modulo2iaunc\\solucionclase06ia\\chatbot.backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3C72C8F6-8F7C-181C-5D7B-533BA5B37F91}|Chatbot.Backend\\Chatbot.Backend.csproj|solutionrelative:chatbot.backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C72C8F6-8F7C-181C-5D7B-533BA5B37F91}|Chatbot.Backend\\Chatbot.Backend.csproj|c:\\modulo2iaunc\\solucionclase06ia\\chatbot.backend\\services\\openaiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C72C8F6-8F7C-181C-5D7B-533BA5B37F91}|Chatbot.Backend\\Chatbot.Backend.csproj|solutionrelative:chatbot.backend\\services\\openaiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C72C8F6-8F7C-181C-5D7B-533BA5B37F91}|Chatbot.Backend\\Chatbot.Backend.csproj|c:\\modulo2iaunc\\solucionclase06ia\\chatbot.backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C72C8F6-8F7C-181C-5D7B-533BA5B37F91}|Chatbot.Backend\\Chatbot.Backend.csproj|solutionrelative:chatbot.backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{44CA3A95-6A95-4BE2-818D-C7BE18360373}|ChatBot.Frontend\\ChatBot.Frontend.csproj|c:\\modulo2iaunc\\solucionclase06ia\\chatbot.frontend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{44CA3A95-6A95-4BE2-818D-C7BE18360373}|ChatBot.Frontend\\ChatBot.Frontend.csproj|solutionrelative:chatbot.frontend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -21,10 +33,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{44CA3A95-6A95-4BE2-818D-C7BE18360373}|ChatBot.Frontend\\ChatBot.Frontend.csproj|c:\\modulo2iaunc\\solucionclase06ia\\chatbot.frontend\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{44CA3A95-6A95-4BE2-818D-C7BE18360373}|ChatBot.Frontend\\ChatBot.Frontend.csproj|solutionrelative:chatbot.frontend\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3C72C8F6-8F7C-181C-5D7B-533BA5B37F91}|Chatbot.Backend\\Chatbot.Backend.csproj|c:\\modulo2iaunc\\solucionclase06ia\\chatbot.backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3C72C8F6-8F7C-181C-5D7B-533BA5B37F91}|Chatbot.Backend\\Chatbot.Backend.csproj|solutionrelative:chatbot.backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,24 +42,37 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "appsettings.Development.json",
-              "DocumentMoniker": "C:\\Modulo2IAUNC\\SolucionClase06IA\\ChatBot.Frontend\\appsettings.Development.json",
-              "RelativeDocumentMoniker": "ChatBot.Frontend\\appsettings.Development.json",
-              "ToolTip": "C:\\Modulo2IAUNC\\SolucionClase06IA\\ChatBot.Frontend\\appsettings.Development.json",
-              "RelativeToolTip": "ChatBot.Frontend\\appsettings.Development.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Modulo2IAUNC\\SolucionClase06IA\\Chatbot.Backend\\appsettings.json",
+              "RelativeDocumentMoniker": "Chatbot.Backend\\appsettings.json",
+              "ToolTip": "C:\\Modulo2IAUNC\\SolucionClase06IA\\Chatbot.Backend\\appsettings.json",
+              "RelativeToolTip": "Chatbot.Backend\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-06-02T18:02:43.976Z",
+              "WhenOpened": "2026-06-02T18:20:53.845Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
+              "Title": "OpenAiService.cs",
+              "DocumentMoniker": "C:\\Modulo2IAUNC\\SolucionClase06IA\\Chatbot.Backend\\Services\\OpenAiService.cs",
+              "RelativeDocumentMoniker": "Chatbot.Backend\\Services\\OpenAiService.cs",
+              "ToolTip": "C:\\Modulo2IAUNC\\SolucionClase06IA\\Chatbot.Backend\\Services\\OpenAiService.cs",
+              "RelativeToolTip": "Chatbot.Backend\\Services\\OpenAiService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAuwCwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T17:49:05.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Modulo2IAUNC\\SolucionClase06IA\\ChatBot.Frontend\\appsettings.json",
               "RelativeDocumentMoniker": "ChatBot.Frontend\\appsettings.json",
@@ -59,12 +80,11 @@
               "RelativeToolTip": "ChatBot.Frontend\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-06-02T18:02:40.978Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-02T18:02:40.978Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 7,
               "Title": "NavMenu.razor",
               "DocumentMoniker": "C:\\Modulo2IAUNC\\SolucionClase06IA\\ChatBot.Frontend\\Components\\Layout\\NavMenu.razor",
               "RelativeDocumentMoniker": "ChatBot.Frontend\\Components\\Layout\\NavMenu.razor",
@@ -72,12 +92,11 @@
               "RelativeToolTip": "ChatBot.Frontend\\Components\\Layout\\NavMenu.razor",
               "ViewState": "AgIAABIAAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-06-02T17:51:13.921Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-02T17:51:13.921Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "Chat.razor",
               "DocumentMoniker": "C:\\Modulo2IAUNC\\SolucionClase06IA\\ChatBot.Frontend\\Components\\Pages\\Chat.razor",
               "RelativeDocumentMoniker": "ChatBot.Frontend\\Components\\Pages\\Chat.razor",
@@ -85,12 +104,11 @@
               "RelativeToolTip": "ChatBot.Frontend\\Components\\Pages\\Chat.razor",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAG0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-06-02T17:51:09.975Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-02T17:51:09.975Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Modulo2IAUNC\\SolucionClase06IA\\ChatBot.Frontend\\Program.cs",
               "RelativeDocumentMoniker": "ChatBot.Frontend\\Program.cs",
@@ -98,21 +116,31 @@
               "RelativeToolTip": "ChatBot.Frontend\\Program.cs",
               "ViewState": "AgIAAAQAAAAAAAAAAAAlwBYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-02T17:51:03.643Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-02T17:51:03.643Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Modulo2IAUNC\\SolucionClase06IA\\Chatbot.Backend\\Program.cs",
               "RelativeDocumentMoniker": "Chatbot.Backend\\Program.cs",
               "ToolTip": "C:\\Modulo2IAUNC\\SolucionClase06IA\\Chatbot.Backend\\Program.cs",
               "RelativeToolTip": "Chatbot.Backend\\Program.cs",
-              "ViewState": "AgIAACcAAAAAAAAAAAAAADQAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-02T17:48:03.029Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-02T17:48:03.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Modulo2IAUNC\\SolucionClase06IA\\ChatBot.Frontend\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "ChatBot.Frontend\\appsettings.Development.json",
+              "ToolTip": "C:\\Modulo2IAUNC\\SolucionClase06IA\\ChatBot.Frontend\\appsettings.Development.json",
+              "RelativeToolTip": "ChatBot.Frontend\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-02T18:02:43.976Z"
             }
           ]
         }

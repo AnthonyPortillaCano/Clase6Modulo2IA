@@ -1,0 +1,80 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+# Build results
+[Bb]in/
+[Oo]bj/
+*.exe
+*.dll
+*.pdb
+*.app
+*.ipr
+*.iws
+*.class
+*.jar
+*.war
+*.ear
+# Publish
+.publish/
+**/publish/
+# NuGet
+*.nupkg
+# NuGet packages folder
+packages/
+# Rider
+.idea/
+*.sln.iml
+# VS Code
+.vscode/
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+# Logs
+*.log
+# User-specific files
+*.log
+*.DS_Store
+Thumbs.db
+# Azure Functions
+.local.settings.json
+# Secret storage
+secrets.json
+# IIS and IISExpress
+iisexpress/**
+*.vsix
+# dotnet user-secrets
+secrets.json
+# ASP.NET Scaffolding
+ScaffoldingReadme.txt
+# Local DB
+*.mdf
+*.ldf
+# Rider caches
+.idea/
+# SQL Server files
+*.mdf
+*.ldf
+# Visual Studio Code workspace files
+*.code-workspace
+# Misc
+*.bak
+*.backup
+*.tmp
+*.temp
+# Index files that may be locked by IDE
+**/FileContentIndex/
+**/*.vsidx
+# Git large file storage
+*.gitattributes
+# Ignore the .publishprofile if present
+*.pubxml
+
+# Allow git to track this file
+!.gitignore
