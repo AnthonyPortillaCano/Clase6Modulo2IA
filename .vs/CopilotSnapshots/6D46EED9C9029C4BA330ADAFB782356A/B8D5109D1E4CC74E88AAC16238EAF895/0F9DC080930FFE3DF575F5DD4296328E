@@ -1,0 +1,90 @@
+﻿@page "/chat"
+@rendermode InteractiveServer
+
+<PageTitle>Chat</PageTitle>
+
+<h1>Chat</h1>
+
+<div class="mb-3">
+    <label for="message" class="form-label">Your message</label>
+    <input id="message" class="form-control" @bind="userMessage" />
+</div>
+
+<div class="mb-3">
+    <label for="topk" class="form-label">Top K (context docs)</label>
+    <input id="topk" type="number" class="form-control" @bind="topK" />
+</div>
+
+<button class="btn btn-primary" @onclick="SendAsync">Send</button>
+
+<hr />
+
+@if (!string.IsNullOrEmpty(responseText))
+{
+    <div class="card">
+        <div class="card-body">
+            <h5 class="card-title">Response</h5>
+            <p class="card-text">@responseText</p>
+        </div>
+    </div>
+}
+
+@if (sources?.Any() == true)
+{
+    <h5 class="mt-3">Sources</h5>
+    <ul>
+        @foreach (var s in sources)
+        {
+            <li><strong>@s.SourceName:</strong> @s.TextSnippet</li>
+        }
+    </ul>
+}
+
+@code {
+    private string userMessage = string.Empty;
+    private int topK = 3;
+    private string? responseText;
+    private List<SourceDto>? sources;
+
+    [Inject]
+    private HttpClient Http { get; set; } = default!;
+
+    private async Task SendAsync()
+    {
+        responseText = null;
+        sources = null;
+        var req = new { Message = userMessage, TopK = topK };
+        try
+        {
+            var res = await Http.PostAsJsonAsync("/api/chat", req);
+            if (res.IsSuccessStatusCode)
+            {
+                var chat = await res.Content.ReadFromJsonAsync<ChatResponseDto>();
+                responseText = chat?.Response;
+                sources = chat?.Sources;
+            }
+            else
+            {
+                var err = await res.Content.ReadFromJsonAsync<Dictionary<string, string>>();
+                responseText = err? ["error"] ?? "Request failed";
+            }
+        }
+        catch (Exception ex)
+        {
+            responseText = ex.Message;
+        }
+    }
+
+    private class ChatResponseDto
+    {
+        public string? Response { get; set; }
+        public List<SourceDto>? Sources { get; set; }
+    }
+
+    private class SourceDto
+    {
+        public string? Id { get; set; }
+        public string? SourceName { get; set; }
+        public string? TextSnippet { get; set; }
+    }
+}

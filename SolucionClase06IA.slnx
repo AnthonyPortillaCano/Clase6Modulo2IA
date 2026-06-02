@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Chatbot.Backend/Chatbot.Backend.csproj" />
+  <Project Path="ChatBot.Frontend/ChatBot.Frontend.csproj" Id="44ca3a95-6a95-4be2-818d-c7be18360373" />
+</Solution>
